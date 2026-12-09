@@ -1,0 +1,225 @@
+STREAMIO IPTV PLAYER
+PRIVACY POLICY
+Effective date: December 9, 2026
+Last updated: December 9, 2026
+Version: 1.0
+Developer: Mehmet Kaan Yılmam
+Contact: studiolabss0@gmail.com
+
+1. Who is responsible and what this policy covers
+
+Mehmet Kaan Yılmam is the developer of Streamio IPTV Player (“Streamio”, the “App”, “we”, “us”) and is responsible for personal data processing under our control. Contact: studiolabss0@gmail.com.
+
+This policy covers the current iPhone and Mac App, Streamio Pro, support communications and our GitHub Pages legal website. It distinguishes information held locally on your device from information processed by Apple, Google, your chosen IPTV Provider and other network services.
+
+Streamio does not operate a central IPTV service or require a developer-hosted Streamio account. Your saved “playlist” is a local profile for a third-party Provider account. The App’s current design does not upload your Provider credentials or watch-history files to a developer-operated server.
+
+This policy is an explanation of processing, not a request for blanket consent. Where consent is required, it must be obtained through a separate appropriate choice.
+
+2. Information at a glance
+
+Current App data flows
+
+ | Information | Purpose | Where it is processed
+
+ | Provider server, username, password and HTTP preference | Sign in and request authorized content | Device Keychain and runtime memory; sent to your Provider and applicable media endpoints
+
+ | Profile name, identifier and account dates | Display and manage saved profiles | Local App files
+
+ | Favorites, groups, category preferences and watch progress | Personalize the library and resume playback | Local App files
+
+ | Catalog, artwork, guides and stream requests | Browse and play media | Device memory and Provider-designated network services
+
+ | Purchase and entitlement information | Verify and restore Pro access | Apple StoreKit and App runtime
+
+ | Advertising and consent information | Provide and measure ads and manage choices | Google services in the free iPhone version, subject to applicable controls
+
+ | Support emails | Answer requests and resolve issues | Our support mailbox and email provider
+
+ | Website connection information | Deliver these legal pages | GitHub Pages hosting infrastructure
+
+3. Provider credentials and local profiles
+
+When you add an account, you supply a profile name, Provider server address, username and password, and choose whether to allow an unencrypted HTTP connection if relevant. The server address, username, password and HTTP preference are stored in the device’s Keychain. A profile identifier, profile name, creation date, validation date and available account expiration date are stored in local App files.
+
+The App uses these details to authenticate directly with your selected Provider and obtain account status, catalogs, program guides and playable media. Xtream-style requests can include the username and password within a request URL. The receiving Provider and its infrastructure may therefore process these credentials and requests.
+
+Credentials for the active profile are also held in memory while needed for the session. The App does not send Provider credentials to the advertising SDK or include them as ad-targeting data. Credentials are not shared through a developer-operated profile-sync service.
+
+4. Favorites, preferences and watch history
+
+Streamio stores category order, pinned and hidden categories, favorite content identifiers, custom group names and group membership locally for each profile. Names you choose for profiles or groups can contain personal information, so avoid sensitive labels on shared devices.
+
+Watch-history files store content and episode identifiers, content type, season and episode numbers where relevant, playback position, duration, completion status and update times. They are used for Recent Watching, episode progress and resuming playback. The current history file does not store content titles, artwork, stream URLs or Provider credentials.
+
+History can reveal viewing interests even when stored as identifiers. It is not sent by the App to the advertising SDK or a developer-run analytics service. The current implementation keeps up to 100 recent movie/series entries and up to 2,000 episode-progress entries per profile; older records can be pruned. There is no Streamio-managed cross-device history synchronization.
+
+5. Catalog, artwork, streaming and network information
+
+The App obtains catalog entries, program guides, descriptions, ratings, posters and media from your Provider or endpoints the Provider specifies. Catalog and artwork caches managed by Streamio are held in memory rather than written as a persistent catalog or artwork archive.
+
+When connecting, the receiving services can see your IP address, requested resource, connection time and technical request information. A Provider can associate playback requests with your account and infer what you watch even though Streamio does not upload a separate watch-history file. Artwork can load from external image hosts named in Provider responses, and those hosts receive connection information when images are requested.
+
+Apple media frameworks and VLC components process stream addresses and media to play them on the device. The App’s API and artwork client uses ephemeral sessions without its own persistent HTTP cookie store or disk response cache. Media frameworks, operating-system services and advertising SDKs have their own behavior; this is not a promise that no component ever buffers media or stores technical data.
+
+AirPlay, when you choose it and compatibility permits, routes media playback through your chosen receiver and Apple’s device services. The receiver and media endpoints may receive stream or connection information needed for playback. Use receivers you trust.
+
+6. Apple purchases and Streamio Pro
+
+Apple handles in-app payment and its associated billing records. Through StoreKit, the App processes signed purchase and entitlement information, including product and transaction identifiers, transaction dates, verification status and refund or revocation status, to unlock, maintain and restore Pro.
+
+These records are handled in the App’s purchase runtime and Apple’s systems. The App does not write a separate receipt archive or purchase-proof flag to its own profile preferences, and does not send StoreKit receipts or transaction records to your IPTV Provider or advertising SDK. We do not receive your full card number, Apple Account password or complete Apple billing details through the App.
+
+Apple may separately provide developers with sales, financial or diagnostic reports under its developer services. Information you voluntarily send with a purchase-support request is handled as support information. See Apple’s App Store privacy information (https://www.apple.com/legal/privacy/data/en/app-store/) for Apple’s independent processing.
+
+7. Google advertising and consent on iPhone
+
+The free production iPhone version integrates Google Mobile Ads (AdMob) and Google’s User Messaging Platform (UMP). The production Mac version does not run Google’s iOS advertising SDK or display production Google ads. Development builds can contain test ads; Mac development placeholders do not make ad-network requests.
+
+Subject to SDK settings, consent and platform permissions, Google may process network/IP information and approximate location derived from it; device or app identifiers; ad impressions and interactions; and diagnostic, performance and app-interaction data. Purposes include ad delivery, measurement, frequency control, fraud prevention and service improvement. We do not provide GPS location, IPTV credentials or watch history as ad-targeting inputs. See Google’s SDK data disclosure (https://developers.google.com/admob/ios/privacy/data-disclosure) and Google’s Privacy Policy (https://policies.google.com/privacy).
+
+The current App sets ad requests to non-personalized. Non-personalized ads can still involve identifiers, local storage and technical data for delivery, reporting, frequency control and fraud prevention. They are not equivalent to “no data collection”. See Google’s explanation of non-personalized ads (https://support.google.com/admob/answer/7676680?hl=en).
+
+Before requesting production ads, the App asks UMP for the applicable privacy status and presents a required form when available. Ads are requested only when UMP indicates they may be requested and Pro is not active. A consent-status update or form can itself communicate with Google before an ad is loaded. Existing valid choices can apply to later sessions.
+
+Where UMP requires a privacy-options entry point, open “About Streamio” and choose “Ad Privacy Choices” to review or change your choice. Required forms and available options depend on your region and the publisher’s Google configuration. Declining optional consent does not require buying Pro; ad behavior depends on the lawful options available. The current App does not request Apple App Tracking Transparency authorization or intentionally access the IDFA through its own code. Other SDK identifiers and contextual processing can still apply.
+
+Once Pro is verified, the App stops requesting ads and discards its cached ads. This does not erase information Google previously received, shut down every previously initialized SDK process, or stop connections necessary for your Provider, Apple purchases or support.
+
+8. Support and diagnostics
+
+If you email studiolabss0@gmail.com, we receive your email address, message, attachments and any technical information you choose to provide. We use it to respond, investigate the issue, maintain necessary support records and handle legal or privacy requests. The mailbox uses Gmail, so Google processes mail under its applicable terms and privacy policy.
+
+Please send only information needed to explain the issue. Redact usernames, passwords, payment information and private stream URLs from screenshots and logs. We do not need your Provider password or Apple Account password for support.
+
+The current App does not integrate a separate developer analytics or crash-reporting service. Playback-error messages are designed to avoid exposing credential-bearing URLs, and VLC logging is disabled in the integration. Apple may collect or share diagnostics depending on your system settings; advertising SDK diagnostics are described separately above. Do not assume that a third-party system report can never contain technical network details.
+
+9. Purposes and legal bases
+
+We use information only for the relevant purposes described here: providing requested playback and local personalization, verifying Pro, presenting lawful advertising and privacy choices, answering support, protecting security and meeting legal duties.
+
+Where the GDPR, UK GDPR or similar rules require a legal basis, the relevant basis depends on the activity:
+
+• Performance of a contract or steps you request: operating requested account, playback, personalization and purchase features and related support.
+
+• Consent: optional advertising storage, identifiers or other processing where consent is required. Consent can be withdrawn for future processing through available controls or by contacting us.
+
+• Legitimate interests: proportionate security, abuse prevention, essential troubleshooting and handling correspondence where this basis is available and does not override your rights. This is not a substitute for consent where consent is legally required.
+
+• Legal obligations: handling applicable accounting, consumer, privacy and lawful-authority requirements.
+
+Where Türkiye’s Law No. 6698 applies, processing must meet the relevant statutory condition, such as necessity for contract performance, a legal duty, establishment or protection of a right, a proportionate legitimate interest, or explicit consent where required. Third-party providers determine the legal bases for their independent processing.
+
+Providing Provider credentials is necessary to use that Provider through the App. A valid store entitlement is necessary to unlock paid features. Support contact details are needed to reply. Optional advertising consent is separate from accepting the Terms and is not a condition for exercising privacy rights.
+
+10. Recipients and disclosure
+
+Information is processed by the recipients relevant to your actions:
+
+• Your selected IPTV Provider and its media or artwork hosts: credentials, account requests and network information needed for the service you select.
+
+• Apple: store transactions, verification, restoration and platform services you use.
+
+• Google and applicable advertising delivery participants: ad and consent data where the free iPhone advertising integration is active. Applicable vendor details may appear in Google’s privacy form and notices.
+
+• Google’s email service: correspondence you send to our support mailbox.
+
+• GitHub: connection information when you view the hosted legal pages.
+
+• Authorities or professional advisers: information we actually hold when reasonably necessary and legally permitted or required for legal compliance, rights protection or handling a claim.
+
+We do not sell Provider credentials or local watch-history files, and do not supply them to ad networks. The App does not provide a public profile, messaging feed or public posting feature. Local data that never leaves your device is not made available to us merely because you use the App.
+
+If operation of the App is transferred, any transfer of personal information we actually hold must respect applicable law, existing protections and required notices. This statement does not authorize us to extract local files from your device.
+
+11. Retention
+
+Retention depends on the information and the system holding it:
+
+• Credentials: remain in the device Keychain until removed through profile deletion or the relevant device/Keychain controls. Do not rely on uninstalling the App to erase Keychain items.
+
+• Profile files, preferences and watch progress: remain locally while the profile is retained, subject to the history limits above. Removing the profile is designed to remove its credentials and associated preferences/history. Replacing its Provider credentials also clears associated preferences/history in the current implementation. A storage or permission failure can prevent complete local cleanup.
+
+• Memory caches and active-session data: are temporary and are discarded through normal cache eviction, session changes or App termination; no precise immediate-erasure time is guaranteed for every framework.
+
+• Store records: are retained by Apple under its rules; deleting a local profile does not erase purchase history.
+
+• Advertising and consent records: are retained by Google and relevant services under their applicable policies. Pro does not retroactively delete them.
+
+• Support correspondence: is kept only as long as needed to resolve and document the request and meet applicable legal or dispute-handling needs. We consider the issue’s status, sensitivity, repeat-contact needs and legal retention duties, then delete or de-identify records no longer needed. Email-provider backups may take additional time to expire.
+
+• Website logs: are retained by GitHub under its hosting and privacy practices.
+
+Device backups, system records or other third-party copies can outlast the active App copy. Streamio does not operate its own cloud backup, and this policy does not promise that operating-system backups are disabled.
+
+12. Security and unencrypted connections
+
+Credentials use the platform Keychain. The App separates credentials from ordinary profile files, avoids persistent API response caching in its own HTTP client and restricts cross-origin redirects in that client. HTTPS connections use system certificate validation.
+
+If you explicitly permit an HTTP-only Provider, credentials, request URLs, media requests and content can travel without transport encryption and may be visible to network intermediaries. An HTTP warning is not a security guarantee. Use HTTPS and trusted Providers whenever possible.
+
+Local files rely on device and operating-system access protections; they are not all separately encrypted by Streamio. Keep the device updated and protected, and remember that other people using an unlocked device may see saved profiles and viewing activity. No storage or transmission method is completely secure. Contact us promptly about suspected exposure involving information under our control.
+
+13. Your choices and how to delete data
+
+• Remove a Provider profile: use the playlist-management screen to remove the saved account. This is the App’s control for deleting that profile’s stored credentials, preferences and viewing history. It does not cancel the Provider’s subscription.
+
+• Change advertising choices: use “Ad Privacy Choices” in “About Streamio” when it is available, and review relevant iOS privacy settings. Controls apply to future processing as described by the applicable service.
+
+• Stop future App activity: stop using or uninstall the App. Remove profiles first if you want their Keychain credentials removed. On Mac, deleting the App bundle alone can leave Application Support files and Keychain items; contact us for guidance if needed.
+
+• Request deletion of support information: email studiolabss0@gmail.com with “Streamio Privacy Request”. Identify the correspondence you want addressed, without sending passwords. Some records may need to be retained for a legal duty or claim, which we will explain where required.
+
+• Address independent third-party records: contact your Provider, Apple or Google for information they independently hold. We cannot directly erase a Provider’s account or Apple’s purchase records.
+
+There is no developer-hosted Streamio account to close. We cannot remotely read or delete files that remain solely on your device. If local deletion fails, contact us for help with the relevant device controls.
+
+14. Privacy rights and requests
+
+Depending on your location and the law that applies to the processing, you may have rights to know whether your information is processed; access it; correct inaccuracies; request deletion, restriction or portability; object to certain processing; and withdraw consent without affecting earlier lawful processing. You may also complain to a competent data-protection authority.
+
+Under applicable Turkish law, rights can include learning the purpose of processing and recipients, requesting correction or erasure where the legal conditions are met, requesting notification of relevant corrections or erasure to recipients, objecting to an adverse result produced exclusively by automated analysis and seeking compensation for unlawful processing.
+
+To exercise a right concerning information under our control, email studiolabss0@gmail.com with “Streamio Privacy Request” and describe the request and relevant App or support interaction. We may request proportionate verification but will not ask for a Provider password. Where allowed, you may use an authorized representative. We respond within the applicable statutory period and explain any lawful exception, extension or further verification needed. You will not be penalized for exercising a privacy right.
+
+The current App does not make legal or similarly significant decisions about you through developer-operated automated profiling. Non-personalized ad delivery and local viewing features should not be interpreted as such a decision-making service.
+
+15. Additional information for US residents
+
+Where applicable state privacy law covers our activities, rights may include access, correction, deletion, portability, appeal of a denied request, and opting out of sale, sharing or targeted advertising as defined by that law. The categories, purposes, sources, recipients and retention criteria are described above. Streamio does not intentionally collect sensitive information such as precise GPS location, health records or government identifiers through App features.
+
+We do not sell local Provider credentials or watch-history files. The current integration requests non-personalized ads rather than behavior-based ad selection. Whether a particular advertising disclosure counts as a statutory “sale” or “sharing” depends on its actual use and applicable law; the non-personalized setting alone is not a guarantee of exemption.
+
+Use the available ad privacy controls and email studiolabss0@gmail.com with “US Privacy Request” or “Do Not Sell or Share” for requests concerning processing under our control. If you appeal a privacy decision, state that in your message. Any legally required opt-out preference signal must be honored for the processing to which it applies; this static legal website does not itself run advertising or analytics scripts.
+
+16. International processing
+
+Google, Apple, GitHub, email infrastructure and your selected Provider can process information in countries other than your own, including countries with different privacy protections. Provider destinations depend on the server and resource addresses you choose. We do not operate a central server that relocates your local history database.
+
+Where restricted international transfers are made under our responsibility, applicable law requires an appropriate transfer basis and safeguards, such as a relevant adequacy decision or valid contractual safeguards with any necessary supplementary measures. Where Turkish law applies, its international-transfer requirements must also be satisfied. This policy is not itself a transfer mechanism or your consent to every transfer. Contact us for information about arrangements relevant to processing under our control; independent providers explain their arrangements in their own notices.
+
+17. Children’s information
+
+Streamio is not directed to children under 13 or a higher applicable local minimum age. It does not request a child’s date of birth or create a dedicated child account. The App’s current implementation does not independently verify every user’s age, and media suitability depends on the Provider and supervising adult.
+
+We do not knowingly seek personal information from children below the applicable age in circumstances requiring parental consent without that consent. If you believe a child has supplied personal information to us, contact studiolabss0@gmail.com so we can assess and, where required, delete information under our control or take other appropriate steps. Local files and independently held Provider or platform data may require separate action.
+
+18. GitHub Pages website and external links
+
+These legal pages are static HTML and CSS. We do not add advertising, analytics, web forms, tracking pixels, cookies or browser-storage scripts to them, and fonts are loaded from your device rather than a third-party font service.
+
+GitHub Pages still processes the network information needed to serve the site, including visitors’ IP addresses and related technical request information, for hosting and security purposes. Its own practices are explained in the GitHub General Privacy Statement (https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Visiting a linked external page or opening an email link invokes that service’s separate practices. Our absence of website trackers does not mean GitHub receives no connection information.
+
+19. Changes to this policy
+
+We will update this policy when the App’s actual practices or applicable requirements change and revise the date above. Where required, material changes will receive additional notice or a new consent request. A new policy does not retroactively authorize processing that required a different legal basis or consent.
+
+20. Contact and complaints
+
+Responsible developer: Mehmet Kaan Yılmam
+App: Streamio IPTV Player
+Privacy contact: studiolabss0@gmail.com
+Suggested subject: Streamio Privacy Request
+
+Please describe your question or the right you want to exercise. You may also contact the competent authority in your location, such as the Turkish Personal Data Protection Authority, an EEA data-protection authority or the UK Information Commissioner where relevant. Contacting us does not prevent you from making a complaint to an authority.
+

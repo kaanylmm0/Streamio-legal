@@ -1,0 +1,172 @@
+STREAMIO IPTV PLAYER
+TERMS OF USE
+Effective date: December 9, 2026
+Last updated: December 9, 2026
+Version: 1.0
+Developer: Mehmet Kaan Yılmam
+Contact: studiolabss0@gmail.com
+
+1. Agreement and developer
+
+These Terms of Use apply to Streamio IPTV Player (the “App”), including Streamio Pro, on iPhone and Mac. The developer and operator is Mehmet Kaan Yılmam (“we”, “us” or “our”). For support, questions, complaints or legal notices, contact studiolabss0@gmail.com.
+
+Please read these Terms before using the App. Where these Terms are presented for your acceptance, using the App signifies your agreement to them to the extent permitted by applicable law. If you do not agree, do not use the App. These Terms do not replace any separate consent required for personal data processing.
+
+Our Privacy Policy (privacy-policy.html) explains data handling. “Provider” means the third-party IPTV or media service whose account details you enter. A saved playlist profile represents your Provider account; it is not an account with us.
+
+2. A media player, with no content included
+
+Streamio is software for accessing and playing media from compatible third-party services that you independently select and are authorized to use. It does not supply, sell, host, distribute or include television channels, movies, series, playlists, IPTV subscriptions or access credentials.
+
+We do not operate your Provider, recommend unauthorized services, guarantee the legality of a Provider’s catalog or grant rights to any third-party content. Purchasing the App or Streamio Pro does not purchase a content subscription, extend a Provider account or authorize access to paid or restricted media.
+
+3. Eligibility and use by minors
+
+You must have legal capacity to enter into these Terms. If you are below the age of legal majority, use is permitted only where local law and the App’s store age rating allow it and a parent or legal guardian gives any required permission and supervises use and purchases.
+
+Streamio is not directed to children under 13 or any higher minimum age required in their location. The App’s age rating does not certify the suitability of media supplied by your Provider. Adults are responsible for selecting lawful, age-appropriate sources and using available device and Provider restrictions. Streamio does not provide its own content moderation or parental-control service.
+
+4. App license and Apple’s standard EULA
+
+The App is licensed, not sold. For versions obtained through the Apple App Store, Apple’s Standard End User License Agreement (Standard EULA) (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) governs the software license unless a valid custom EULA is separately supplied through the applicable distribution channel. These Terms supplement that license with App-specific service and use conditions; publishing this page does not replace Apple’s Standard EULA or register a custom EULA.
+
+Your use must comply with the applicable Apple Media Services usage rules. Nothing here restricts rights granted by those rules, mandatory law or applicable open-source licenses. In a conflict about the App Store software license, the applicable EULA and mandatory law take precedence.
+
+5. Your Provider accounts and credentials
+
+You must obtain and maintain your own lawful Provider account and enter accurate connection details. Keep your credentials and device secure. Do not use another person’s credentials without authorization, exceed your Provider’s connection limits, or share access contrary to the Provider’s agreement.
+
+We cannot create, renew, recover or cancel Provider subscriptions, reset Provider passwords, unlock channels or reverse a Provider’s charges. Direct those requests to the Provider. Adding multiple accounts in Pro does not increase any Provider’s permitted simultaneous streams or remove territorial restrictions.
+
+Use trustworthy sources and prefer HTTPS. If you choose an unencrypted HTTP connection, account details, requests and media traffic may be exposed in transit. Your confirmation of an HTTP warning does not waive any rights or duties imposed by law.
+
+6. Lawful content and prohibited conduct
+
+You must have all permissions needed to access and view each source, including any territorial, age, subscription, household, personal-use or public-performance permissions that apply. The ability to open a stream does not establish that its use is lawful.
+
+You must not use the App to:
+
+• Access or distribute pirated, stolen, unlawfully intercepted or otherwise unauthorized media.
+
+• Bypass digital rights management, payment requirements, access controls, geographic restrictions or lawful technical protections.
+
+• Rebroadcast, publicly exhibit, resell or otherwise exploit content without the relevant rights.
+
+• Engage in illegal conduct, infringement, fraud, harassment, or unauthorized access to systems or accounts.
+
+• Introduce malicious code, interfere with services or attempt to compromise another user’s information.
+
+• Copy, modify, reverse engineer, redistribute or sublicense proprietary App components except where the applicable license or law permits it.
+
+These restrictions do not prohibit activities expressly allowed by applicable law, including mandatory interoperability rights or rights under open-source licenses.
+
+7. Features, playback and technical limitations
+
+The App supports compatible Xtream-style Provider accounts and browsing of available live television, movies and series. Content descriptions, artwork, ratings, categories, program guides, account expiration information, subtitle tracks and audio tracks depend on the Provider. They may be incomplete, inaccurate or unavailable.
+
+Playback depends on your device, operating system, network, Provider authorization, stream format, codec and server availability. Apple playback technology and, for supported cases, VLC technology are used. We do not promise support for every stream, codec, resolution, DRM scheme or Provider implementation.
+
+Catch-up playback is available only when the Provider supports and authorizes it; it uses the Provider’s archive and is not a Streamio recording or cloud-storage service. AirPlay requires Pro, compatible equipment and a compatible stream through the Apple player; streams using the VLC playback engine may not support AirPlay. The App does not include a user-facing recording or offline media-download feature.
+
+Recent Watching, resume positions and next-episode playback depend on available metadata and playback events. Autoplay may continue to the next episode unless canceled or playback is stopped. Network, mobile-data, roaming, electricity and Provider charges remain your responsibility.
+
+8. Free use and Streamio Pro
+
+The free version supports one saved Provider account, playback and available Recent Watching and resume features. The free iPhone version can display advertisements. Streamio Pro unlocks additional saved accounts, favorites, custom favorite groups and AirPlay for compatible streams, and removes advertising supplied by the App. The current production Mac version does not serve Google mobile ads.
+
+Pro does not remove advertisements embedded in a Provider’s stream, sponsor segments or commercials within a broadcast. It does not change the Provider’s service or supply content. Review the in-App purchase screen for the features offered with your version before buying.
+
+9. One-time purchase, price and access
+
+Streamio Pro is currently offered as a one-time, non-consumable Apple in-app purchase. It is not an automatically renewing subscription and does not have recurring Pro subscription fees. Any separate Provider subscription is independent.
+
+The price, currency and applicable tax information shown in Apple’s purchase confirmation apply to the transaction. There is no fixed worldwide price in these Terms. Apple processes the payment under its applicable terms. We do not receive your full payment-card number.
+
+Pro becomes available after Apple reports a valid, verified purchase. A canceled, failed, unverified or pending purchase does not activate Pro; a purchase awaiting approval can activate once approved and verified. Refunded or revoked purchases may lose Pro access in accordance with Apple’s records and applicable law.
+
+Where “lifetime” is used to describe this purchase, it refers to a non-expiring Pro entitlement for this App without recurring fees. It is not a fixed subscription term or a promise that the App, every future product, all operating systems or a Provider’s service will exist forever. This does not permit us to disregard paid entitlements or mandatory consumer remedies.
+
+10. Restore purchases, sharing and refunds
+
+Pro is associated with the Apple Account used for the purchase, not an IPTV profile. Use “Restore Purchases” on the Pro screen with the relevant Apple Account. Store access and an internet connection may be needed for purchases or restoration. Offline availability depends on verified purchase information available on the device.
+
+Access across devices or platforms depends on the same eligible App Store product and Apple’s rules. Family Sharing applies only where Apple and the product configuration make it available; these Terms do not promise that it is enabled.
+
+For purchases billed by Apple, request eligible refunds through reportaproblem.apple.com (https://reportaproblem.apple.com/) or Apple Support. See Apple’s refund instructions (https://support.apple.com/en-us/118223). Eligibility depends on the transaction, region and applicable law; these Terms do not impose a blanket “no refunds” rule. Deleting a profile or uninstalling the App does not itself request a refund or cancel a Provider subscription.
+
+11. Advertising and external services
+
+Where enabled, the free iPhone version uses Google Mobile Ads and Google’s User Messaging Platform for privacy choices. The current App requests non-personalized ads; this does not mean that no personal data is processed. Ad availability and required consent vary. Available privacy controls are described in the Privacy Policy.
+
+Advertisements, external links and Provider services are third-party offerings. Their presence is not our endorsement. Separate terms and privacy notices may apply, and you must comply with applicable third-party agreements, including your network and Provider agreements. We remain responsible for our own legal obligations.
+
+12. Saved profiles, history and device changes
+
+Saved Provider credentials are held in the device’s Keychain. Profile information, preferences and watch progress are stored locally as described in the Privacy Policy. Streamio does not provide its own account or viewing-history synchronization service between devices.
+
+Do not rely on Streamio as the sole record of credentials, purchases or watch progress. Saved data may become inaccessible after device loss, storage failures, operating-system changes or deletion. Keep any essential Provider details securely outside the App. Removing a saved profile does not delete the Provider’s records or cancel the underlying account.
+
+13. Intellectual property and open-source components
+
+The App’s proprietary code, branding and original interface materials belong to their respective rights holders. Third-party channels, titles, artwork, logos and media remain the property of their respective owners. No ownership or content license is transferred to you through these Terms.
+
+The App includes VLC technology by VideoLAN and contributors. Applicable components are licensed under the GNU Lesser General Public License, version 2.1 or later, and other relevant notices. See the App’s “About & Open Source Licenses” area, LGPL license (https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html), VLCKit project (https://code.videolan.org/videolan/VLCKit) and VLC source project (https://code.videolan.org/videolan/vlc). Relevant open-source license rights take precedence over conflicting restrictions in these Terms. These links do not replace any source, notice or relinking obligations that apply to distribution.
+
+14. Copyright and other rights notices
+
+To report an alleged infringement involving the App or materials we control, email studiolabss0@gmail.com with your contact details, identification of the protected work or right, the specific material or behavior concerned, and an explanation of your authority and the alleged violation. Please do not send passwords or private stream URLs.
+
+We will assess sufficiently detailed notices and take appropriate action within our control and as required by law. We do not host the Provider’s media and cannot directly remove it from the Provider’s servers. For material hosted by a Provider, also contact the Provider or relevant rights holder. This contact is not a representation that we operate a registered statutory copyright-agent service.
+
+15. Updates, support and service changes
+
+For App support, contact studiolabss0@gmail.com. We provide support and remedies required by applicable law; no particular response time or additional service-level commitment is promised. Apple does not provide developer maintenance or App support under these Terms.
+
+Updates may address security, compatibility or functionality. Features and technical requirements may change, and a Provider may change or discontinue its service independently. We will respect applicable duties to provide updates, notify you of material changes, preserve paid rights or provide remedies where required.
+
+We may discontinue App services where reasonably necessary, including for legal, security or operational reasons. Where legally required or reasonably practicable, we will give advance notice and explain available options. Nothing here removes rights arising from a paid purchase or applicable consumer law.
+
+16. Ending use and enforcement
+
+You can stop using the App at any time. Remove saved profiles if you want to remove their associated local account data, and uninstall the App if desired. Keychain and platform-managed records may need separate attention as explained in the Privacy Policy.
+
+Where lawful and technically available, we may restrict features or terminate rights under these supplementary Terms for a material breach or a legal or security necessity. We do not claim a remote power to delete your Provider account or device files. Any notice, opportunity to remedy or refund required by law remains available. Termination of the software license is governed by its applicable EULA.
+
+17. Warranties and consumer protections
+
+Except for express commitments and rights that cannot lawfully be excluded, the App is provided on an “as available” basis. We do not guarantee uninterrupted, error-free or universal playback, the accuracy of Provider materials or the continued availability of any third-party service.
+
+Nothing in these Terms excludes statutory guarantees of conformity, satisfactory quality, fitness for purpose, reasonable care, required updates or other non-waivable consumer rights. Applicable repair, replacement, price-reduction, cancellation or refund rights remain available. The governing software EULA also addresses warranty allocation for App Store versions.
+
+18. Responsibility and liability
+
+Each party is responsible for its conduct as applicable law provides. To the extent permitted by law, we are not responsible for losses caused solely by a Provider’s independent actions, an unauthorized source you choose, or circumstances outside our reasonable control.
+
+Any exclusion of indirect or consequential business losses applies only where enforceable. We do not exclude or limit liability for fraud, fraudulent misrepresentation, intentional misconduct, death or personal injury caused by negligence, applicable data-protection liability, or any liability that cannot legally be excluded or limited. These Terms do not impose an unlimited consumer indemnity or override the protections of the applicable EULA or mandatory law.
+
+19. Applicable law and disputes
+
+Applicable law, including mandatory consumer protections and the rules on jurisdiction, determines your rights. Nothing in these supplementary Terms deprives you of protections or access to courts, consumer authorities or dispute-resolution bodies available under the mandatory law of your usual residence.
+
+The applicable software EULA governs its own choice-of-law provisions. These supplementary Terms do not introduce mandatory arbitration, a class-action waiver or an exclusive foreign court requirement. For an informal resolution, contact studiolabss0@gmail.com; contacting us first is not a condition of exercising a statutory right.
+
+20. Export rules and general provisions
+
+You must comply with applicable export-control and sanctions laws. The Apple-distributed software remains subject to the export restrictions and usage conditions in its applicable EULA.
+
+If a provision is unenforceable, the remaining provisions continue to apply to the extent permitted by law. A failure to enforce a provision does not waive it. Transfer of any rights or obligations by us must respect applicable notice requirements and must not reduce mandatory consumer protections. These supplementary Terms, the applicable EULA and any specific purchase disclosures form the relevant agreement for their respective subjects.
+
+21. Changes to these Terms
+
+We may revise these Terms to reflect legal requirements, security needs or changes to the App. The updated version will show a revised date. Material changes will be brought to your attention through an appropriate method where required; fresh acceptance will be requested where legally necessary.
+
+Changes do not retroactively remove accrued rights or vary a completed purchase contrary to applicable law. If you do not accept a proposed change, you may stop using the App and retain any remedies the law provides.
+
+22. Contact
+
+Developer: Mehmet Kaan Yılmam
+App: Streamio IPTV Player
+Support and legal inquiries: studiolabss0@gmail.com
+
+For privacy requests, use the same address with the subject “Streamio Privacy Request”. For technical support, include your App version, device model and a description of the issue. Do not send Provider passwords, payment-card details or credential-bearing stream links.
+
