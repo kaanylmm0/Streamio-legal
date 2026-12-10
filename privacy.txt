@@ -1,14 +1,13 @@
 STREAMIO IPTV PLAYER
 PRIVACY POLICY
 Effective date: December 9, 2026
-Last updated: December 9, 2026
-Version: 1.0
-Developer: Mehmet Kaan Yılmam
+Last updated: December 10, 2026
+Version: 1.1
 Contact: studiolabss0@gmail.com
 
-1. Who is responsible and what this policy covers
+1. Responsibility and scope
 
-Mehmet Kaan Yılmam is the developer of Streamio IPTV Player (“Streamio”, the “App”, “we”, “us”) and is responsible for personal data processing under our control. Contact: studiolabss0@gmail.com.
+The developer of Streamio IPTV Player (“Streamio” or the “App”) is responsible for personal data processing under its control. Contact: studiolabss0@gmail.com.
 
 This policy covers the current iPhone and Mac App, Streamio Pro, support communications and our GitHub Pages legal website. It distinguishes information held locally on your device from information processed by Apple, Google, your chosen IPTV Provider and other network services.
 
@@ -108,8 +107,6 @@ Where the GDPR, UK GDPR or similar rules require a legal basis, the relevant bas
 
 • Legal obligations: handling applicable accounting, consumer, privacy and lawful-authority requirements.
 
-Where Türkiye’s Law No. 6698 applies, processing must meet the relevant statutory condition, such as necessity for contract performance, a legal duty, establishment or protection of a right, a proportionate legitimate interest, or explicit consent where required. Third-party providers determine the legal bases for their independent processing.
-
 Providing Provider credentials is necessary to use that Provider through the App. A valid store entitlement is necessary to unlock paid features. Support contact details are needed to reply. Optional advertising consent is separate from accepting the Terms and is not a condition for exercising privacy rights.
 
 10. Recipients and disclosure
@@ -125,8 +122,6 @@ Information is processed by the recipients relevant to your actions:
 • Google’s email service: correspondence you send to our support mailbox.
 
 • GitHub: connection information when you view the hosted legal pages.
-
-• Authorities or professional advisers: information we actually hold when reasonably necessary and legally permitted or required for legal compliance, rights protection or handling a claim.
 
 We do not sell Provider credentials or local watch-history files, and do not supply them to ad networks. The App does not provide a public profile, messaging feed or public posting feature. Local data that never leaves your device is not made available to us merely because you use the App.
 
@@ -178,8 +173,6 @@ There is no developer-hosted Streamio account to close. We cannot remotely read 
 
 Depending on your location and the law that applies to the processing, you may have rights to know whether your information is processed; access it; correct inaccuracies; request deletion, restriction or portability; object to certain processing; and withdraw consent without affecting earlier lawful processing. You may also complain to a competent data-protection authority.
 
-Under applicable Turkish law, rights can include learning the purpose of processing and recipients, requesting correction or erasure where the legal conditions are met, requesting notification of relevant corrections or erasure to recipients, objecting to an adverse result produced exclusively by automated analysis and seeking compensation for unlawful processing.
-
 To exercise a right concerning information under our control, email studiolabss0@gmail.com with “Streamio Privacy Request” and describe the request and relevant App or support interaction. We may request proportionate verification but will not ask for a Provider password. Where allowed, you may use an authorized representative. We respond within the applicable statutory period and explain any lawful exception, extension or further verification needed. You will not be penalized for exercising a privacy right.
 
 The current App does not make legal or similarly significant decisions about you through developer-operated automated profiling. Non-personalized ad delivery and local viewing features should not be interpreted as such a decision-making service.
@@ -196,7 +189,7 @@ Use the available ad privacy controls and email studiolabss0@gmail.com with “U
 
 Google, Apple, GitHub, email infrastructure and your selected Provider can process information in countries other than your own, including countries with different privacy protections. Provider destinations depend on the server and resource addresses you choose. We do not operate a central server that relocates your local history database.
 
-Where restricted international transfers are made under our responsibility, applicable law requires an appropriate transfer basis and safeguards, such as a relevant adequacy decision or valid contractual safeguards with any necessary supplementary measures. Where Turkish law applies, its international-transfer requirements must also be satisfied. This policy is not itself a transfer mechanism or your consent to every transfer. Contact us for information about arrangements relevant to processing under our control; independent providers explain their arrangements in their own notices.
+Where restricted international transfers are made under our responsibility, applicable law requires an appropriate transfer basis and safeguards, such as a relevant adequacy decision or valid contractual safeguards with any necessary supplementary measures. This policy is not itself a transfer mechanism or your consent to every transfer. Contact us for information about arrangements relevant to processing under our control; independent providers explain their arrangements in their own notices.
 
 17. Children’s information
 
@@ -216,10 +209,9 @@ We will update this policy when the App’s actual practices or applicable requi
 
 20. Contact and complaints
 
-Responsible developer: Mehmet Kaan Yılmam
 App: Streamio IPTV Player
 Privacy contact: studiolabss0@gmail.com
 Suggested subject: Streamio Privacy Request
 
-Please describe your question or the right you want to exercise. You may also contact the competent authority in your location, such as the Turkish Personal Data Protection Authority, an EEA data-protection authority or the UK Information Commissioner where relevant. Contacting us does not prevent you from making a complaint to an authority.
+Please describe your question or the right you want to exercise. You may also contact the competent authority in your location, such as an EEA data-protection authority or the UK Information Commissioner where relevant. Contacting us does not prevent you from making a complaint to an authority.
 

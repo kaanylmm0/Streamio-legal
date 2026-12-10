@@ -1,14 +1,13 @@
 STREAMIO IPTV PLAYER
 TERMS OF USE
 Effective date: December 9, 2026
-Last updated: December 9, 2026
-Version: 1.0
-Developer: Mehmet Kaan Yılmam
+Last updated: December 10, 2026
+Version: 1.1
 Contact: studiolabss0@gmail.com
 
-1. Agreement and developer
+1. Agreement and scope
 
-These Terms of Use apply to Streamio IPTV Player (the “App”), including Streamio Pro, on iPhone and Mac. The developer and operator is Mehmet Kaan Yılmam (“we”, “us” or “our”). For support, questions, complaints or legal notices, contact studiolabss0@gmail.com.
+These Terms of Use apply to Streamio IPTV Player (the “App”), including Streamio Pro, on iPhone and Mac. For support, questions, complaints or legal notices, contact studiolabss0@gmail.com.
 
 Please read these Terms before using the App. Where these Terms are presented for your acceptance, using the App signifies your agreement to them to the extent permitted by applicable law. If you do not agree, do not use the App. These Terms do not replace any separate consent required for personal data processing.
 
@@ -144,11 +143,9 @@ Each party is responsible for its conduct as applicable law provides. To the ext
 
 Any exclusion of indirect or consequential business losses applies only where enforceable. We do not exclude or limit liability for fraud, fraudulent misrepresentation, intentional misconduct, death or personal injury caused by negligence, applicable data-protection liability, or any liability that cannot legally be excluded or limited. These Terms do not impose an unlimited consumer indemnity or override the protections of the applicable EULA or mandatory law.
 
-19. Applicable law and disputes
+19. Applicable law and user rights
 
-Applicable law, including mandatory consumer protections and the rules on jurisdiction, determines your rights. Nothing in these supplementary Terms deprives you of protections or access to courts, consumer authorities or dispute-resolution bodies available under the mandatory law of your usual residence.
-
-The applicable software EULA governs its own choice-of-law provisions. These supplementary Terms do not introduce mandatory arbitration, a class-action waiver or an exclusive foreign court requirement. For an informal resolution, contact studiolabss0@gmail.com; contacting us first is not a condition of exercising a statutory right.
+These Terms do not limit any mandatory consumer rights or legal remedies available to users under applicable law. Matters relating to the App’s software license are governed by Apple’s applicable End User License Agreement.
 
 20. Export rules and general provisions
 
@@ -164,9 +161,8 @@ Changes do not retroactively remove accrued rights or vary a completed purchase 
 
 22. Contact
 
-Developer: Mehmet Kaan Yılmam
 App: Streamio IPTV Player
-Support and legal inquiries: studiolabss0@gmail.com
+Support: studiolabss0@gmail.com
 
 For privacy requests, use the same address with the subject “Streamio Privacy Request”. For technical support, include your App version, device model and a description of the issue. Do not send Provider passwords, payment-card details or credential-bearing stream links.
 
