@@ -1,0 +1,30 @@
+STREAMIO IPTV PLAYER — APPLE TV PRIVACY POLICY
+Effective and last updated: December 14, 2026
+Support: studiolabss0@gmail.com
+
+SCOPE AND PURCHASE
+This notice covers Streamio on Apple TV (tvOS). The app is a one-time paid App Store download, with no recurring app subscription or in-app Pro purchase. No channels or IPTV subscription are included. Apple independently handles account, payment, download and purchase records. The app does not receive your full card number or Apple Account password.
+
+ACCOUNT AND DEVICE DATA
+You provide a playlist name, Provider server address, username, password and, if needed, permission to use HTTP. Credentials are stored in the Apple TV Keychain; profile identifiers, names and account dates are stored in local app settings. Active account details, catalog images, searches and player state are processed on the device. The current tvOS player does not write a separate persistent viewing-history database. Streamio does not upload your playlist database to a developer server or synchronize it through a Streamio cloud account.
+
+NETWORK RECIPIENTS
+Your chosen Provider receives credentials and account/media requests. Credentials can appear in Xtream request URLs. Providers and their media or artwork hosts receive IP addresses, requested resources and connection information and can infer viewing activity. Use authorized, trusted Providers and review their notices. HTTP traffic can expose credentials and media to network intermediaries; prefer HTTPS.
+
+ADS AND DIAGNOSTICS
+The current tvOS app has no advertising network, developer analytics or crash-reporting SDK and does not use advertising identifiers for tracking. We do not sell personal information or share it for cross-context behavioral advertising. Provider-embedded commercials can still appear. Playback errors are assessed locally. Apple may handle system diagnostics under your settings.
+
+SUPPORT AND PURPOSES
+Emailing support supplies your address, message and chosen attachments to our Gmail mailbox. Send no passwords or private stream links. We use information to provide requested features and support, protect security and meet legal duties. Where required, legal bases include contract performance, proportionate legitimate interests, legal obligations or consent. Consent can be withdrawn for future processing where applicable.
+
+RETENTION AND DELETION
+Credentials and profiles remain until removed through app/device controls. Use Manage Playlists and confirm Remove Playlist to remove credentials and the local profile; associated local-file cleanup can fail if storage or permissions fail. Runtime caches are temporary and tvOS may purge storage. Uninstalling alone may leave Keychain records. Removal does not cancel your Provider account or erase Apple records. Support records are kept only as needed for the request and applicable legal needs, then deleted or de-identified. Protect shared-device access; security is not absolute.
+
+RIGHTS AND OTHER SERVICES
+Depending on applicable law, you may request access, correction, deletion, restriction or portability, object, withdraw consent, appeal or complain to an authority. Email support with "Streamio Apple TV Privacy Request"; proportionate verification may be needed, never your Provider password. We respond within applicable legal periods without penalizing requests. We cannot remotely access local-only files. Independent services may process information internationally; transfers under our responsibility require a valid basis and safeguards where applicable. The app is not directed to children under 13 or a higher local minimum age; adults should supervise content and shared use.
+
+WEBSITE AND UPDATES
+Our static legal pages contain no tracking scripts or advertising; GitHub processes hosting connection data. We update this notice and provide further notice or consent where required.
+
+Full policy and linked provider notices:
+https://kaanylmm0.github.io/Streamio-legal/privacy-policy-tvos.html
